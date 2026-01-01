@@ -1,4 +1,4 @@
-# BI & Controlling Portfolio (anonymisiert)
+# BI & Controlling Portfolio
 
 Ich baue BI-Lösungen für bessere Entscheidungsbasis: SSOT, automatisiertes Reporting, Ursachenanalysen.
 Toolstack: Power BI (DAX), Power Query/Dataflows, SQL.
